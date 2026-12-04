@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/
+.coverage
+.pytest_cache/
+.booking-preview-test/
